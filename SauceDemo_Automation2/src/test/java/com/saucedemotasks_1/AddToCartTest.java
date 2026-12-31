@@ -23,6 +23,7 @@ public class AddToCartTest extends Baseclass_Saucedemo {
 		//Print Actual Product Name
 		System.out.println("Actual Product in cart: "+ ActualProduct);
 		Thread.sleep(3000);
-		
+			
+		//The Code was updated
 	}
 }

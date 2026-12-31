@@ -24,6 +24,6 @@ public class AddToCartTest extends Baseclass_Saucedemo {
 		System.out.println("Actual Product in cart: "+ ActualProduct);
 		Thread.sleep(3000);
 			
-		//The Code was updated
+		//The Code is updated
 	}
 }
